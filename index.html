@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Buscador de Filmes</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>🎬 Buscador de Filmes</h1>
+
+    <!-- Abas -->
+    <div class="abas">
+      <button class="aba active" data-aba="busca">Buscar</button>
+      <button class="aba" data-aba="favoritos">❤️ Favoritos</button>
+    </div>
+
+    <!-- Campo de busca -->
+    <div class="busca-container" id="busca-container">
+      <input
+        type="text"
+        id="input-busca"
+        placeholder="Digite o nome de um filme..."
+      />
+      <button id="btn-buscar">Buscar</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Mensagem de estado -->
+    <p id="mensagem">Digite um filme para começar!</p>
+
+    <!-- Grade de filmes -->
+    <div class="grade" id="grade"></div>
+  </main>
+
+  <!-- Modal de detalhes -->
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal" id="modal">
+      <button class="fechar-modal" id="fechar-modal">✕</button>
+      <div id="modal-conteudo"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
