@@ -21,7 +21,7 @@ App para buscar filmes usando a API do TMDB, feito com HTML, CSS e JavaScript pu
 ## Como usar
 
 1. Clone o repositório:
-git clone https://github.com/SEU_USUARIO/buscador-de-filmes.git
+git clone https://github.com/PedroNogueira2009/buscador-de-filmes.git
 
 2. Abra o arquivo `index.html` no navegador
 
